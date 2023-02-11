@@ -1,1 +1,1 @@
-Welcome to the formation wiki!
+Welcome to the formation wiki
